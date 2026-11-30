@@ -5,7 +5,7 @@
     --muted: #898da3;
     --line: #282c3b;
     --cyan: #42f5ff;
-    --pink: #e04455;
+    --pink: #ff3cac;
     --font-mono: "Courier New", monospace;
 }
 
@@ -28,7 +28,7 @@ body {
     overflow-x: hidden;
     padding: 40px 20px;
     background:
-        radial-gradient(ellipse at 80% 15%, #e0445513 0, transparent 32%),
+        radial-gradient(ellipse at 80% 15%, #ff3cac13 0, transparent 32%),
         radial-gradient(ellipse at 15% 65%, #42f5ff10 0, transparent 36%),
         var(--bg);
     color: var(--text);
@@ -221,8 +221,8 @@ body {
 }
 
 .profile-header h1 span {
-    color: var(--pink);
-    text-shadow: 0 0 20px #e0445535;
+    color: var(--cyan);
+    text-shadow: 0 0 20px #42f5ff35;
 }
 
 .description {
@@ -261,7 +261,7 @@ body {
     padding: 20px;
     border: 1px solid #42f5ff45;
     background: linear-gradient(145deg, #111521f2, #0c0f18f2);
-    box-shadow: 7px 7px 0 #e0445520, 0 15px 45px #0005;
+    box-shadow: 7px 7px 0 #ff3cac20, 0 15px 45px #0005;
 }
 
 .section-heading {
@@ -492,4 +492,4 @@ body {
         animation-iteration-count: 1 !important;
         transition-duration: .01ms !important;
     }
-}
+    }
